@@ -11,8 +11,8 @@ Learn about ShubhoR's background, interests, and professional journey.
 2. Projects
 Explore key projects, including:
 
--- ProjectName 1: **calculator** application designed using HTML, CSS, and JavaScript. Unlike traditional static calculators, it focuses on clean design.
--- ProjectName 2: The **Weather App** provides real-time updates for any location. Users can view the current temperature, humidity, wind speed, and other weather details.
+-- Project Name 1: calculator application designed using HTML, CSS, and JavaScript. Unlike traditional static calculators, it focuses on clean design.
+-- Project Name 2: The Weather App provides real-time updates for any location. Users can view the current temperature, humidity, wind speed, and other weather details.
 
 3. Skills
 A showcase of technical and soft skills, including:
