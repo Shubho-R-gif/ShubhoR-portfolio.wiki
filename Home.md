@@ -24,7 +24,7 @@ Details on how to connect or collaborate:
 
 Email: subhor.workwith@gmail.com
 LinkedIn: [Your Profile](https://www.linkedin.com/in/subho-halder-5b9aa127b/)
-GitHub: [Your Repository](hhttps://github.com/Shubho-R-gif)
+GitHub: [Your Repository](https://github.com/Shubho-R-gif?tab=repositories)
 
 ### Goals
 
