@@ -17,7 +17,6 @@ Explore key projects, including:
 
 ### 3. Skills
 A showcase of technical and soft skills, including:
-
 Programming Languages: Python, JavaScript.
 Frameworks: React.
 
