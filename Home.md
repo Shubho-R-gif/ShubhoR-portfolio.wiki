@@ -1,10 +1,10 @@
 # Welcome to the ShubhoR Portfolio Wiki!
 This wiki serves as a comprehensive guide to the ShubhoR Portfolio Project, outlining the features, technologies, and goals of the project. Use the navigation to explore various sections in detail.
 
-### Overview
+## Overview
 The ShubhoR Portfolio is a personal portfolio designed to showcase skills, projects, and achievements. This platform is a testament to continuous learning, creativity, and professional growth.
 
-### Sections
+## Sections
 ### 1. About Me
 Learn about ShubhoR's background, interests, and professional journey.
 
